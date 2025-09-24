@@ -545,6 +545,8 @@ if(OSMSCOUT_BUILD_TESTS)
   endif()
 endif()
 
+add_subdirectory(gles-test)
+
 # display build configuration
 message(STATUS)
 message(STATUS "libosmscout ${PROJECT_VERSION} build configuration:")
